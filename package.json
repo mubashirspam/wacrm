@@ -36,7 +36,11 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "migrate:staging": "node scripts/migrate.js staging",
+    "migrate:prod": "node scripts/migrate.js prod",
+    "migrate:status:staging": "node scripts/migrate.js status staging",
+    "migrate:status:prod": "node scripts/migrate.js status prod"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
